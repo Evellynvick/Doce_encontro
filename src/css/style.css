@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f2d1d4;
+    color: #333;
+}
+
+header {
+    background-color: #f2d1d4;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+header h1 {
+    color:#829672;
+    font-size: 32px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #829672;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+
+}
+
+nav a:hover {
+    color: #ffe4ea;
+}
+
+.hero {
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url('https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&w=1200&auto=format&fit=crop') center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+
+}
+
+.hero-content h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    background-color: #d8959b;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    
+}
+
+.btn:hover  {
+    background-color: #ff1493;
+}
+
+section {
+    padding: 60px 20px;
+
+}
+
+.titulo {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 36px;
+    color: #344c3d;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+
+}
+
+.card  {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    
+}
+
+.card:hover {
+    transform: translate(-5px);
+    
+}
+
+.card img {
+    width: 180px;
+    height: 220px;
+    object-fit: cover;
+    
+}
+img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    padding-top: 10px;
+   
+}
+
+.card-content {
+    padding: 20px;
+    text-align: center;
+}
+
+.card-content h3 {
+    margin-bottom: 10px;
+    color: #cf5c64;
+}
+
+.sobre {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+.contato {
+    text-align: center;
+    background-color: #f2d1d4;
+    padding: 50px 20px;
+}
+
+.contato p {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+footer {
+    background-color: #829672;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+}
